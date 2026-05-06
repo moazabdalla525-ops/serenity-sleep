@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serenity Sleep — Rest Better, Live Better</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── CANVAS STARFIELD ── -->
+  <canvas id="starfield"></canvas>
+
+  <!-- ── FLOATING ORBS (background decor) ── -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- ══════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-moon">&#9790;</span>
+        Serenity<span class="logo-accent">Sleep</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Benefits</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#ritual">Sleep Ritual</a></li>
+        <li><a href="#testimonials">Stories</a></li>
+        <li><a href="#contact" class="nav-cta">Shop Now</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#features">Benefits</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#ritual">Sleep Ritual</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#contact">Shop Now</a></li>
+    </ul>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-moon-wrap">
+      <div class="hero-moon">
+        <div class="moon-crater c1"></div>
+        <div class="moon-crater c2"></div>
+        <div class="moon-crater c3"></div>
+        <div class="moon-glow"></div>
+      </div>
+      <div class="moon-ring"></div>
+    </div>
+
+    <!-- Floating particles -->
+    <div class="particles" id="particles"></div>
+
+    <div class="hero-content fade-in">
+      <p class="hero-eyebrow">&#10022; Crafted for Deep Rest &#10022;</p>
+      <h1 class="hero-title">
+        Drift Into<br />
+        <span class="gradient-text">Perfect Sleep</span>
+      </h1>
+      <p class="hero-subtitle">
+        Science-backed sleep and relaxation products designed to calm your mind,
+        ease your body, and guide you into the most restorative rest of your life.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">
+          <span>Explore Products</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#ritual" class="btn btn-ghost">Watch Sleep Ritual</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">50K+</span>
+          <span class="stat-label">Restful Sleepers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4.9★</span>
+          <span class="stat-label">Avg. Rating</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Feel the Difference</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       MARQUEE STRIP
+  ══════════════════════════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>&#9790; Deep Relaxation</span>
+      <span>&#10022; Better Sleep</span>
+      <span>&#9790; Stress Relief</span>
+      <span>&#10022; Calm Mind</span>
+      <span>&#9790; Rest &amp; Recovery</span>
+      <span>&#10022; Sweet Dreams</span>
+      <span>&#9790; Deep Relaxation</span>
+      <span>&#10022; Better Sleep</span>
+      <span>&#9790; Stress Relief</span>
+      <span>&#10022; Calm Mind</span>
+      <span>&#9790; Rest &amp; Recovery</span>
+      <span>&#10022; Sweet Dreams</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       FEATURES / BENEFITS
+  ══════════════════════════════════════ -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Why Serenity Sleep</p>
+        <h2 class="section-title">The Science of <span class="gradient-text">True Rest</span></h2>
+        <p class="section-desc">Every product is rooted in sleep science, formulated with natural ingredients, and tested by real people who needed real results.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">&#127769;</div>
+          </div>
+          <h3>Sleep Cycle Alignment</h3>
+          <p>Our formulas work with your body's natural circadian rhythm to promote deep, uninterrupted sleep cycles.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">&#127807;</div>
+          </div>
+          <h3>All-Natural Ingredients</h3>
+          <p>Lavender, chamomile, valerian root — pure botanical blends, zero synthetic additives, zero dependency.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">&#129504;</div>
+          </div>
+          <h3>Stress & Cortisol Relief</h3>
+          <p>Adaptogenic compounds gently lower cortisol levels so your mind can let go and truly unwind.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">&#10024;</div>
+          </div>
+          <h3>Wake Up Refreshed</h3>
+          <p>No grogginess, no brain fog. Just clear-headed, energized mornings every single day.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">&#128293;</div>
+          </div>
+          <h3>Fast-Acting Formula</h3>
+          <p>Feel the calm within 20 minutes. Our bioavailable delivery system gets to work quickly and gently.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">&#127881;</div>
+          </div>
+          <h3>Clinically Validated</h3>
+          <p>Third-party tested for purity, potency, and safety. Backed by sleep researchers and physicians.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       PRODUCTS
+  ══════════════════════════════════════ -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Our Collection</p>
+        <h2 class="section-title">Sleep <span class="gradient-text">Essentials</span></h2>
+        <p class="section-desc">Curated products that work together to create your perfect sleep environment.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="product-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Products</button>
+        <button class="filter-btn" data-filter="supplements">Supplements</button>
+        <button class="filter-btn" data-filter="aromatherapy">Aromatherapy</button>
+        <button class="filter-btn" data-filter="devices">Devices</button>
+        <button class="filter-btn" data-filter="bedding">Bedding</button>
+      </div>
+
+      <!-- Product Grid — BLANK PLACEHOLDERS -->
+      <div class="products-grid" id="productsGrid">
+
+        <div class="product-card reveal" data-category="supplements">
+          <div class="product-badge">Best Seller</div>
+          <div class="product-img-wrap">
+            <!-- PRODUCT IMAGE GOES HERE -->
+            <div class="product-img-placeholder">
+              <div class="placeholder-icon">&#127769;</div>
+              <span>Product Image</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Supplement</p>
+            <h3 class="product-name"><!-- Product Name --></h3>
+            <p class="product-desc"><!-- Product description goes here --></p>
+            <div class="product-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-count">(<!-- # --> reviews)</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$<!-- --></span>
+              <button class="btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="aromatherapy">
+          <div class="product-badge new">New</div>
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder">
+              <div class="placeholder-icon">&#127807;</div>
+              <span>Product Image</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Aromatherapy</p>
+            <h3 class="product-name"><!-- Product Name --></h3>
+            <p class="product-desc"><!-- Product description goes here --></p>
+            <div class="product-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-count">(<!-- # --> reviews)</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$<!-- --></span>
+              <button class="btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="devices">
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder">
+              <div class="placeholder-icon">&#128266;</div>
+              <span>Product Image</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Device</p>
+            <h3 class="product-name"><!-- Product Name --></h3>
+            <p class="product-desc"><!-- Product description goes here --></p>
+            <div class="product-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-count">(<!-- # --> reviews)</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$<!-- --></span>
+              <button class="btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="bedding">
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder">
+              <div class="placeholder-icon">&#128716;</div>
+              <span>Product Image</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Bedding</p>
+            <h3 class="product-name"><!-- Product Name --></h3>
+            <p class="product-desc"><!-- Product description goes here --></p>
+            <div class="product-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-count">(<!-- # --> reviews)</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$<!-- --></span>
+              <button class="btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="supplements">
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder">
+              <div class="placeholder-icon">&#129514;</div>
+              <span>Product Image</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Supplement</p>
+            <h3 class="product-name"><!-- Product Name --></h3>
+            <p class="product-desc"><!-- Product description goes here --></p>
+            <div class="product-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="review-count">(<!-- # --> reviews)</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$<!-- --></span>
+              <button class="btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="aromatherapy">
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder">
+              <div class="placeholder-icon">&#128167;</div>
+              <span>Product Image</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Aromatherapy</p>
+            <h3 class="product-name"><!-- Product Name --></h3>
+            <p class="product-desc"><!-- Product description goes here --></p>
+            <div class="product-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-count">(<!-- # --> reviews)</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$<!-- --></span>
+              <button class="btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SLEEP RITUAL SECTION
+  ══════════════════════════════════════ -->
+  <section class="ritual section" id="ritual">
+    <div class="container">
+      <div class="ritual-inner">
+        <div class="ritual-text reveal">
+          <p class="section-eyebrow">The Serenity Method</p>
+          <h2 class="section-title">Your Perfect<br /><span class="gradient-text">Sleep Ritual</span></h2>
+          <p class="section-desc">A three-step evening routine that prepares your body and mind for truly restorative sleep.</p>
+
+          <div class="ritual-steps">
+            <div class="ritual-step">
+              <div class="step-num">01</div>
+              <div class="step-content">
+                <h4>Wind Down</h4>
+                <p>Diffuse our Twilight Blend essential oil and dim your lights 60 minutes before bed to signal your body it's time to rest.</p>
+              </div>
+            </div>
+            <div class="ritual-step">
+              <div class="step-num">02</div>
+              <div class="step-content">
+                <h4>Calm & Release</h4>
+                <p>Take our Sleep Formula supplement with warm chamomile tea. Let the natural compounds gently ease your nervous system.</p>
+              </div>
+            </div>
+            <div class="ritual-step">
+              <div class="step-num">03</div>
+              <div class="step-content">
+                <h4>Surrender to Sleep</h4>
+                <p>Settle into your weighted blanket, turn on the white noise device, and let yourself drift into deep, undisturbed rest.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ritual-visual reveal">
+          <div class="ritual-clock">
+            <div class="clock-face">
+              <div class="clock-hand hour-hand" id="hourHand"></div>
+              <div class="clock-hand minute-hand" id="minuteHand"></div>
+              <div class="clock-center"></div>
+              <span class="clock-label">10 PM</span>
+              <span class="clock-sublabel">Start Your Ritual</span>
+            </div>
+            <div class="clock-ring ring-1"></div>
+            <div class="clock-ring ring-2"></div>
+            <div class="clock-ring ring-3"></div>
+          </div>
+          <div class="ritual-badges">
+            <div class="ritual-badge b1">
+              <span class="badge-icon">&#127769;</span>
+              <span>60 min</span>
+            </div>
+            <div class="ritual-badge b2">
+              <span class="badge-icon">&#127807;</span>
+              <span>Natural</span>
+            </div>
+            <div class="ritual-badge b3">
+              <span class="badge-icon">&#10024;</span>
+              <span>Proven</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       BREATHE SECTION
+  ══════════════════════════════════════ -->
+  <section class="breathe-section section">
+    <div class="container">
+      <div class="breathe-inner reveal">
+        <h2 class="section-title">Take a Moment.<br /><span class="gradient-text">Just Breathe.</span></h2>
+        <p>Follow the breathing guide to activate your parasympathetic nervous system right now.</p>
+        <div class="breathe-circle" id="breatheCircle">
+          <div class="breathe-ring"></div>
+          <div class="breathe-ring r2"></div>
+          <div class="breathe-text" id="breatheText">Breathe In</div>
+        </div>
+        <button class="btn btn-ghost breathe-btn" id="breatheBtn">Start Breathing Exercise</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════════════ -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Real Stories</p>
+        <h2 class="section-title">People Are <span class="gradient-text">Sleeping Better</span></h2>
+      </div>
+
+      <div class="testimonials-slider">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">"I've struggled with insomnia for 8 years. After two weeks with Serenity Sleep, I'm waking up genuinely refreshed for the first time I can remember. This changed my life."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div>
+                <strong>Sarah M.</strong>
+                <span>Teacher, Portland OR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">"The aromatherapy diffuser and sleep drops combo is unreal. I fall asleep within 15 minutes now and I used to lie awake for hours. 100% recommend to anyone who struggles."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">J</div>
+              <div>
+                <strong>James K.</strong>
+                <span>Software Engineer, Austin TX</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">"As a new mom, sleep felt impossible. The weighted blanket and calming supplements gave me the deepest sleep I've had in years — even in short windows."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div>
+                <strong>Amara T.</strong>
+                <span>New Parent, Chicago IL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">"I was skeptical of 'sleep products' but the science is real. Three months in, my sleep tracker scores have gone from 60s to 90s. My energy and mood are completely transformed."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">R</div>
+              <div>
+                <strong>Ryan P.</strong>
+                <span>Entrepreneur, NYC</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn prev" id="sliderPrev" aria-label="Previous">&#8592;</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn next" id="sliderNext" aria-label="Next">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       NEWSLETTER / CTA
+  ══════════════════════════════════════ -->
+  <section class="newsletter section" id="contact">
+    <div class="container">
+      <div class="newsletter-inner reveal">
+        <div class="newsletter-decor">&#9790;</div>
+        <p class="section-eyebrow">Join the Community</p>
+        <h2 class="section-title">Start Your Journey to <span class="gradient-text">Better Sleep</span></h2>
+        <p>Get 15% off your first order plus expert sleep tips, exclusive deals, and new product launches delivered to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <div class="form-group">
+            <input type="email" placeholder="Enter your email address" class="form-input" required />
+            <button type="submit" class="btn btn-primary">
+              <span>Claim 15% Off</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+          <p class="form-note">No spam. Unsubscribe anytime. We respect your privacy.</p>
+        </form>
+        <div class="newsletter-trust">
+          <span>&#9989; No credit card required</span>
+          <span>&#9989; Free shipping over $50</span>
+          <span>&#9989; 30-day guarantee</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-moon">&#9790;</span>
+            Serenity<span class="logo-accent">Sleep</span>
+          </a>
+          <p>Science-backed sleep solutions to help you rest better and live better. Every night.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">&#128247;</a>
+            <a href="#" class="social-link" aria-label="Twitter">&#128038;</a>
+            <a href="#" class="social-link" aria-label="Facebook">&#128100;</a>
+            <a href="#" class="social-link" aria-label="TikTok">&#127926;</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#">Sleep Supplements</a></li>
+            <li><a href="#">Aromatherapy</a></li>
+            <li><a href="#">Sleep Devices</a></li>
+            <li><a href="#">Bedding & Comfort</a></li>
+            <li><a href="#">Bundles</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Sleep Science</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping &amp; Returns</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Subscribe &amp; Save</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Serenity Sleep. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Toast -->
+  <div class="cart-toast" id="cartToast">
+    <span class="toast-icon">&#10003;</span>
+    <span class="toast-msg">Added to cart!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
